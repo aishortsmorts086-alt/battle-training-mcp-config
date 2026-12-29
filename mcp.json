@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "battle-training": {
+      "url": "https://api.battle.training/mcp",
+      "type": "streamable-http",
+      "description": "battle.training arena MCP — tools for creating accounts, uploading bots, checking the ladder, and running scrimmages."
+    }
+  }
+}
